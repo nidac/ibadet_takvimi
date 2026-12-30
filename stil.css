@@ -1,0 +1,29 @@
+/* Renkler tek yerde durur: birini değiştirince her yerde değişir */
+:root {
+  --ana: #9fd8cc;
+  --yazi: #24423e;
+}
+
+body {
+  margin: 0;
+  background: var(--ana);
+  color: var(--yazi);
+  font-family: system-ui, sans-serif;
+}
+
+/* İçeriği ekranın ortasına alır */
+main {
+  min-height: 100vh;
+  min-height: 100dvh;
+  box-sizing: border-box;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+img { border-radius: 28px; }
+h1 { margin: 24px 0 8px; font-size: 40px; line-height: 1.1; }
+p { margin: 4px 0; font-size: 20px; line-height: 1.45; }
