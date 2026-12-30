@@ -1,1 +1,1 @@
-ibadet takvimi uygulaması
+ibadet takvimi uygulamasi
